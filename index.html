@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thomas — Portafolio</title>
+<meta name="description" content="Portafolio de Thomas — desarrollo web y experiencia del cliente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#top" class="logo"><span>&lt;</span>Thomas<span>/&gt;</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#stack">Stack</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="themeToggle" aria-label="Cambiar tema">☾</button>
+    <button id="navBurger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">👋 disponible para proyectos</p>
+      <h1>Hola, soy <em>Thomas</em>.<br>Construyo experiencias<br>web claras y útiles.</h1>
+      <p class="sub">Desarrollador de software en formación enfocado en el desarrollo web y móvil. Con un enfoque centrado en el usuario: atractivas por fuera, eficientes por dentro y cuidadas hasta el último detalle.</p>
+      <div class="cta">
+        <a href="#proyectos" class="btn primary">Ver proyectos</a>
+        <a href="#contacto" class="btn ghost">Hablemos</a>
+      </div>
+    </div>
+
+    <div class="console">
+      <div class="console-bar"><i></i><i></i><i></i><span>status.sh</span></div>
+      <div class="console-body">
+        <p>thomyszh@dev$ whoami</p>
+        <p class="out" id="typedRole">&nbsp;</p>
+        <p>thomyszh@dev$ stack --list</p>
+        <ul><li>HTML5 · CSS3 · JS</li><li>Diseño responsivo</li><li>Godot · 2D</li></ul>
+        <p>thomyszh@dev$ <span class="cursor"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sobre-mi">
+    <p class="tag">// sobre mí</p>
+    <h2>Quién soy</h2>
+    <p class="lead">Soy estudiante en Perú con interés por el desarrollo de software y la creación de productos digitales. Disfruto convertir ideas en aplicaciones funcionales, cuidando tanto el rendimiento como la experiencia del usuario. Siempre busco aprender nuevas tecnologías y mejorar en cada proyecto.</p> <br>
+    <p>Más que escribir código, me interesa crear productos que las personas disfruten usar. Me gusta cuidar los detalles, aprender de cada experiencia y de las críticas constructivas, y afrontar nuevos retos que impulsen mi crecimiento como desarrollador.</p>
+    <div class="facts">
+      <div class="fact"><span>🎓</span>Diseño y Desarrollo de Software</div>
+      <div class="fact"><span>💻</span>Desarrollo Full Stack</div>
+      <div class="fact"><span>🇵🇪</span>Perú</div>
+    </div>
+  </section>
+
+  <section class="section" id="proyectos">
+    <p class="tag">// proyectos</p>
+    <h2>Cosas que he construido</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="card-tag">E-COMMERCE</span>
+        <h3>Sweet Cakes</h3>
+        <p>Sitio de e-commerce para repostería, con maquetado semántico y estilos unificados mediante variables CSS.</p>
+        <div class="chips"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <a href="https://github.com/thomyszh07/ProyectWebSweetCakes.git" class="link" target="_blank" rel="noopener noreferrer">Ver proyecto ↗</a>
+        <a href="https://thomyszh07.github.io/ProyectWebSweetCakes/" class="link" target="_blank" rel="noopener noreferrer">Ver página ↗</a>
+      </article>
+      <article class="card">
+        <span class="card-tag">GODOT / JUEGO 2D</span>
+        <h3>La Cámara Secreta</h3>
+        <p>Videojuego 2D desarrollado en Godot Engine, con exploración y resolución de puzzles.</p>
+        <div class="chips"><span>Godot</span><span>GDScript</span><span>2D</span></div>
+        <a href="https://gitlab.com/Thomyszh/la-camara-secreta.git" class="link" target="_blank" rel="noopener noreferrer">Ver proyecto ↗</a>
+    </article>
+    </div>
+  </section>
+
+<section class="section" id="stack">
+  <p class="tag">// stack</p>
+  <h2>Con qué trabajo</h2>
+  <div class="stack-grid">
+    
+    <div class="stack-cat">
+      <p class="stack-cat-title">Frontend</p>
+      <div class="stack-icons">
+        <div class="icon-item"><img src="https://cdn.simpleicons.org/html5" alt="HTML5" loading="lazy"><span>HTML5</span></div>
+        <div class="icon-item"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/css/default.svg" alt="CSS3" loading="lazy"><span>CSS3</span></div>
+        <div class="icon-item"><img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" loading="lazy"><span>JavaScript</span></div>
+      </div>
+    </div>
+
+    <div class="stack-cat">
+      <p class="stack-cat-title">Diseño</p>
+      <div class="stack-icons">
+        <div class="icon-item"><img src="https://cdn.simpleicons.org/figma" alt="Figma" loading="lazy"><span>Figma</span></div>
+      </div>
+    </div>
+
+    <div class="stack-cat">
+      <p class="stack-cat-title">Herramientas</p>
+      <div class="stack-icons">
+        <div class="icon-item"><img src="https://cdn.simpleicons.org/git" alt="Git" loading="lazy"><span>Git</span></div>
+        <div class="icon-item"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/gitlab/default.svg" alt="Git" loading="lazy"><span>GitLab</span></div>
+        <div class="icon-item"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/github/dark.svg" alt="GitHub" loading="lazy"><span>GitHub</span></div>
+        <div class="icon-item"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/visual-studio-code/default.svg" alt="VS Code" loading="lazy"><span>VS Code</span></div>
+        <div class="icon-item"><img src="https://cdn.simpleicons.org/godotengine" alt="Godot" loading="lazy"><span>Godot</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <section class="section" id="contacto">
+    <p class="tag">// contacto</p>
+    <h2>Hablemos</h2>
+    <p class="lead">¿Tienes un proyecto en mente o quieres conversar? Escríbeme directamente.</p>
+
+    <div class="contact-card">
+    <div class="contact-email-row">
+      <span class="contact-email-icon">✉</span>
+      <div class="contact-email-text">
+        <p class="contact-email-label">Correo</p>
+        <button class="contact-email" id="copyEmail" data-email="thomyszh@outlook.com">
+          thomyszh@outlook.com
+        </button>
+      </div>
+      <span class="copy-hint" id="copyHint">Copiar</span>
+    </div>
+
+    <div class="contact-links">
+      <a href="mailto:thomyszh@outlook.com" class="btn primary">✉ Enviar correo</a>
+      <a href="https://github.com/thomyszh07" class="btn ghost" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://gitlab.com/Thomyszh" class="btn ghost" target="_blank" rel="noopener noreferrer">GitLab ↗</a>
+      <a href="https://www.linkedin.com/in/thomyszh/" class="btn ghost" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+
+    <div class="footer-brand">
+      <div class="logo">&lt;Thomyszh/&gt;</div>
+      <p class="footer-tagline">
+        Desarrollo web y creación de productos digitales.
+      </p>
+    </div>
+
+    <div>
+      <div class="footer-col-title">Navegación</div>
+
+      <nav class="footer-nav">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Thomyszh. Todos los derechos reservados.</span>
+
+    <a href="#top" class="back-to-top">
+      Volver arriba ↑
+    </a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
